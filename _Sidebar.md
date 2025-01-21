@@ -1,6 +1,6 @@
 <h1> 🦷 Test1 </h1>
     <ul>
-        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/%ED%8C%80-%EC%BB%A8%EB%B2%A4%EC%85%98t"> 🦗 팀 컨벤션</a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/team-convention"> 🦗 팀 컨벤션</a> </li>
         <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/test"> 🍺 템플릿</a> </li>
     </ul>
 
