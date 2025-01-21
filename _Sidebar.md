@@ -7,7 +7,7 @@
 <h1> :closed_book: 회고록 </h1>
     <ul>
         <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/DailyScrum"> 데일리 개발 회고록</a> </li>
-        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/Templates"> 정규 회의 </a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/Meetings"> 정규 회의 </a> </li>
     </ul>
 
 <h1> 토글 </h1>
