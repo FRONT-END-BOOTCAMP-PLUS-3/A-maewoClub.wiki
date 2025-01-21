@@ -4,12 +4,18 @@
         <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/Templates">  템플릿</a> </li>
     </ul>
 
-<h1> :closed_book: Test2 </h1>
+<h1> :closed_book: 회고록 </h1>
+    <ul>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/TeamConvetion"> 데일리 회고록</a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/Templates"> </a> </li>
+    </ul>
+
+<h1> 토글 </h1>
     <details>
         <summary>
             🤖 토글~
         </summary>
         <ul>
-            <li><a href="https://lucas.codesquad.kr/main/">토글 tmp</a></li>
+            <li><a href="https://github.com">토글 tmp</a></li>
         </ul>
     </details>
