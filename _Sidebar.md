@@ -1,7 +1,7 @@
 <h1> 🦷 Test1 </h1>
     <ul>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🦗 팀 컨벤션</a> </li>
-        <li><a href="https://github.com/rbgus2002/be-was/wiki/test"> 🍺 템플릿</a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/test"> 🦗 팀 컨벤션</a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/test"> 🍺 템플릿</a> </li>
     </ul>
 
 <h1> 🤡 Test2 </h1>
