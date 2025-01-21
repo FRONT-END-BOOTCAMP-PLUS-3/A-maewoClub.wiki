@@ -1,10 +1,10 @@
-<h1> 🦷 Test1 </h1>
+<h1> :blue_book: 팀 규칙 </h1>
     <ul>
-        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/TeamConvetion"> 🦗 팀 컨벤션</a> </li>
-        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/test"> 🍺 템플릿</a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/TeamConvetion"> 팀 컨벤션</a> </li>
+        <li><a href="https://github.com/FRONT-END-BOOTCAMP-PLUS-3/A-maewoClub/wiki/Templates">  템플릿</a> </li>
     </ul>
 
-<h1> 🤡 Test2 </h1>
+<h1> :closed_book: Test2 </h1>
     <details>
         <summary>
             🤖 토글~
